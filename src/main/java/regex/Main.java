@@ -38,7 +38,7 @@ public class Main {
      * @return whether the string satisfies the password requirements
      */
     public static boolean checkForPassword(String str, int minLength) {
-        if (str.length() < minLength | str == null) {
+        if (str == null || str.length() < minLength) {
             return false;
         }
         final boolean propertyOne = Pattern.matches("^(?=.*[a-z])(?=.*[A-Z])(?=.*\\d).+$", str);
